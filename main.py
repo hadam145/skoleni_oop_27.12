@@ -1,13 +1,9 @@
-from clovek import Clovek
+from jazyk import Jazyk
 from programator import Programator
 
+jazyk_csharp = Jazyk.PHP
 
-# petr = Clovek("jmeno",20)
-#
-# print(petr)
-#
-
-filip = Programator("filip", 10, "PHP")
+print(jazyk_csharp.value)
 
 
-print(filip.vrat_povolani())
+filip = Programator("filip",1,Jazyk.PHP)

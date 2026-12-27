@@ -10,7 +10,7 @@ class Nakladak:
         if self._naklad - hmotnost > 0:
             self._naklad -= hmotnost
         else:
-            print("Nemůžu vyložit více než je naloženo")
+            raise "Nemůžu vyložit více než je naloženo"
 
     def vypis(self):
         print(f"Mám naloženo {self._naklad} kg.")

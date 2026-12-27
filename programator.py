@@ -1,3 +1,4 @@
+import jazyk
 from clovek import Clovek
 
 # Programator dedi z tridy Clovek (kulaté závorky ())
@@ -5,7 +6,7 @@ class Programator(Clovek):
 
     # Má vlastní konstruktor, volá konstruktor předka
     # Přes super()
-    def __init__(self, jmeno, vek, jazyk):
+    def __init__(self, jmeno, vek,jazyk):
         super().__init__(jmeno, vek)
         self.jazyk = jazyk
 
