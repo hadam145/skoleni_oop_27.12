@@ -24,4 +24,9 @@ class Clovek:
     def pozdrav(self, typ_pozdravu = "Dobrý den"):
         return f"{typ_pozdravu}, jsem {self.jmeno}, mám {self.__vek} let."
 
+    # Magická metoda __str__(), upravujeme výchozí chování
+    # Volá se ve chvíli, kdy se snažíme vypsat instanci do konzole
+    def __str__(self):
+        return f"{self.jmeno}, {self.vek}"
+
     # Definice třídy Clovek

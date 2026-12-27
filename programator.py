@@ -14,5 +14,8 @@ class Programator(Clovek):
     def pozdrav(self, typ_pozdravu = "Dobrý den"):
         return super().pozdrav() + f" programuju v {self.jazyk}"
 
+    def __str__(self):
+        return f"{self.jmeno}, {self.vek}, {self.jazyk}"
+
 
 
