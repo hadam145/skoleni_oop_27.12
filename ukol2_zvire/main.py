@@ -1,13 +1,13 @@
-from zvire import Zvire
+from clovek import Clovek
+from programator import Programator
 
-vrana = Zvire(5,"Modrá")
 
-vrana.vypis()
+petr = Clovek("Petr",15)
 
-print(vrana.letave)
+filip = Programator("Filip", 23, "C#")
 
-vrana.nakrm(5)
+print(filip.pozdrav())
 
-print(vrana.letave)
+print(filip.jazyk)
 
-vrana.vypis()
+print(petr.pozdrav())
