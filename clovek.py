@@ -2,16 +2,26 @@
 class Clovek:
     # Atributy třídy Clovek
     jmeno = ""
-    vek = 0
+    __vek = 0 # privátní atribut, neměl bych měnit
+
+
+    @property
+    def vek(self):
+        return self.__vek
+
+    @vek.setter
+    def set_vek(self, novy_vek):
+        if novy_vek > 0:
+            self.__vek = novy_vek
 
     # Konstruktor, přebírá jmeno, vek a nastaví hodnoty těchto atributů
     def __init__(self, jmeno, vek):
         self.jmeno = jmeno
-        self.vek = vek
+        self.__vek = vek
 
     # Metoda pozdrav, má atribut self (má každá metoda v pythonu)
     # přijímá parametr typ_pozdravu
     def pozdrav(self, typ_pozdravu = "Dobrý den"):
-        return f"{typ_pozdravu}, jsem {self.jmeno}, mám {self.vek} let."
+        return f"{typ_pozdravu}, jsem {self.jmeno}, mám {self.__vek} let."
 
     # Definice třídy Clovek
