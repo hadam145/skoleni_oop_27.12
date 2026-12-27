@@ -1,4 +1,3 @@
-import jazyk
 from clovek import Clovek
 
 # Programator dedi z tridy Clovek (kulaté závorky ())

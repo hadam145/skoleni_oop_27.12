@@ -1,5 +1,5 @@
-from clovek import Clovek
-from programator import Programator
+from lide.clovek import Clovek
+from lide.programator import Programator
 from ukol2_zvire.zvire import Zvire
 
 petr = Clovek("Petr",15)

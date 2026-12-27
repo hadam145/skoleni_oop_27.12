@@ -1,15 +1,27 @@
 from abc import ABC, abstractmethod
 
+class Test:
+    pass
+
 # Definice třídy Clovek
 class Clovek(ABC):
     # Atributy třídy Clovek
     jmeno = ""
     __vek = 0 # privátní atribut, neměl bych měnit
+    _pocet_lidi = 0
+
+    @staticmethod
+    def pridej_cloveka():
+        Clovek._pocet_lidi += 1
+
+    @staticmethod
+    def vrat_pocet_lidi():
+        return Clovek._pocet_lidi
+
 
     @abstractmethod
     def vrat_povolani(self):
         pass
-
 
     @property
     def vek(self):
@@ -24,6 +36,7 @@ class Clovek(ABC):
     def __init__(self, jmeno, vek):
         self.jmeno = jmeno
         self.__vek = vek
+        Clovek.pridej_cloveka()
 
     # Metoda pozdrav, má atribut self (má každá metoda v pythonu)
     # přijímá parametr typ_pozdravu
