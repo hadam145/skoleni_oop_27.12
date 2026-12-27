@@ -9,6 +9,9 @@ class Programator(Clovek):
         super().__init__(jmeno, vek)
         self.jazyk = jazyk
 
+    def vrat_povolani(self):
+        return "Programátor!"
+
     # Má vlastní metodu pozdrav, která volá přes super()
     # metodu pozdrav z předka a přidává navíc jazyk
     def pozdrav(self, typ_pozdravu = "Dobrý den"):

@@ -1,8 +1,14 @@
+from abc import ABC, abstractmethod
+
 # Definice třídy Clovek
-class Clovek:
+class Clovek(ABC):
     # Atributy třídy Clovek
     jmeno = ""
     __vek = 0 # privátní atribut, neměl bych měnit
+
+    @abstractmethod
+    def vrat_povolani(self):
+        pass
 
 
     @property

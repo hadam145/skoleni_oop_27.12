@@ -1,10 +1,13 @@
 from clovek import Clovek
+from programator import Programator
 
-# karel je instance vytvořená podle třídy Clovek
-karel = Clovek("Karel",42)
 
-print(karel.vek)
+# petr = Clovek("jmeno",20)
+#
+# print(petr)
+#
 
-vek = 50
-print(karel.pozdrav("Cau"))
+filip = Programator("filip", 10, "PHP")
 
+
+print(filip.vrat_povolani())
