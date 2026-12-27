@@ -12,5 +12,5 @@ lenka = Clovek()
 lenka.jmeno = "Lenka"
 lenka.vek = 20
 
-print(f"Jmenuji se {karel.jmeno} a mám {karel.vek} let.")
-print(f"Jmenuji se {lenka.jmeno} a mám {lenka.vek} let.")
+print(karel.pozdrav("Dobrý den"))
+print(lenka.pozdrav("Ahoj"))
