@@ -4,7 +4,7 @@ class Test:
     pass
 
 # Definice třídy Clovek
-class Clovek(ABC):
+class Clovek:
     # Atributy třídy Clovek
     jmeno = ""
     __vek = 0 # privátní atribut, neměl bych měnit
@@ -17,11 +17,11 @@ class Clovek(ABC):
     @staticmethod
     def vrat_pocet_lidi():
         return Clovek._pocet_lidi
-
-
-    @abstractmethod
-    def vrat_povolani(self):
-        pass
+    #
+    #
+    # @abstractmethod
+    # def vrat_povolani(self):
+    #     pass
 
     @property
     def vek(self):
