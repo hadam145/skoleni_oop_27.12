@@ -1,16 +1,5 @@
-from kalkulacka import Kalkulacka
+from jazyk import Jazyk
 
-kalkulacka = Kalkulacka()
+jazyk_csharp = Jazyk.CSHARP
 
-x = int(input("Zadej x: "))
-y = int(input("Zadej y: "))
-
-try:
-    vysledek = kalkulacka.vydel(x,y)
-    print(vysledek)
-except ZeroDivisionError as e:
-    print("Dělení nulou!")
-except Exception as e:
-    print(e)
-finally:
-    pass
+print(jazyk_csharp.value)
